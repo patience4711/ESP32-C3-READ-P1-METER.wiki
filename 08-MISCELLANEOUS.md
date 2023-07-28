@@ -1,0 +1,32 @@
+
+08 MISCELLANEOUS
+    
+Edit mode: 
+Markdown
+## SECURITY:
+Since this software is public, it would be easy to hack. This is why we have the option to configure a security. This means that the access to configuration pages is prevented from outside our home network. Therefor the IP of the client is compared with that of the router. When there is a match (e.g. both have "192.168." (8 characters), the client is from inside. <br>
+
+The securitylevel variable ( configurable via the wifi config portal) is used to configure the length of the first part that should match.<br> 
+**example 1:** With a router IP starting with "172.30.1" and a client with "172.30.0.25" we can set the security level 7. Only "172.30." (the first 7 characters) match.<br> 
+**Example 2:** With a router IP starting with "192.168.0" and a client with "192.168.0.234 you can set the security level to 9.<br>
+
+This way you can figure out what number you should use, the higher the better. 
+Now we can put it open to the world with more peace of mind. But use a strong password if you do. <br>
+**note** the default value is 0, which means no security.
+
+## SOFTWARE UPDATE:
+The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
+
+## request data via http:
+**http://ip_of_esp_ecu/API/telegram** returnes the last valid complete telegram that was received.
+When you issue a link like **http://ip_of_esp_ecu/get.Data**, you'l get the signifficant data in a json with the format: {"ECON_HT":0,"ECON_LT":51.775,"ERET_HT":0,"ERET_LT":24.413,"PACTUAL_CON":335,"PACTUAL_RET":0,"enR":24.413,"enC":51.775,"aPo":335,"gAs":16.713,"rm":0}<br>
+The numeric values are float.<br> 
+ - ECON_HT     = Energy consumed High tariff<br> 
+ - ECON_LT     = Energy consumed Low tariff <br>
+ - ERET_HT     = Energy returned High tariff<br> 
+ - ERET_LT     = Energy returned Low tariff <br>
+ - PACTUAL_CON = actual power consumed<br>
+ - PACTUAL_RET = actual power returned<br>
+ - mGAS        = gas consumed<br>
+
+
