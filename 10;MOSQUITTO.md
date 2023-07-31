@@ -1,12 +1,13 @@
-{"idx":910,"nvalue":0,"svalue":"51775.00;0.00;24413.00;0.00;335.00;0.00"}
-{"idx":911,"nvalue":0,"svalue":"16.713;"}
+
 ## PURPOSE
 With the help of mosquitto you can share the inverterdata with Thingspeak, Home assistant, Domoticz, or other home automation systems. If you are not familiair with mosquitto, please google to find information about concepts such as broker, topic, etc. 
 # settings
 You should enable mosquitto in the the mosquitto page. You do this by choosing one of the available mqtt formats. In the infopage you can check the state of mosquitto (should be connected). In the console you can try 10;testmqtt to debug<br>
 
 ## WORKING
-The results of the pollings are sent in the chosen format. This is mostly a json format. For example if your chosen format is 1, the mosquitto message will have the form {"idx":910,"nvalue":0,"svalue":"51775.00;0.00;24413.00;0.00;335.00;0.00"} and for the gas {"idx":911,"nvalue":0,"svalue":"16.713;"} These mesages are used by Domoticz to update the p1 meter sensor and the gas usage sensor.
+The results of the pollings are sent in the chosen format. This is mostly a json format. For example if your chosen format is 1, the mosquitto message will have the form {"idx":910,"nvalue":0,"svalue":"51775.00;0.00;24413.00;0.00;335.00;0.00"} 
+and for the gas {"idx":911,"nvalue":0,"svalue":"16.713;"} 
+These mesages are used by Domoticz to update the p1 meter sensor and the gas usage sensor.
 
 Other formats are:
 format 2: {"econ_lt":51.78,"econ_ht":0.00,"eret_ht":24.41,"eret_lt":0.00,"actualp_con":335.00,"actualp_ret":0.00,"gas":16.713}
