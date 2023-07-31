@@ -1,8 +1,3 @@
-
-08 MISCELLANEOUS
-    
-Edit mode: 
-Markdown
 ## SECURITY:
 Since this software is public, it would be easy to hack. This is why we have the option to configure a security. This means that the access to configuration pages is prevented from outside our home network. Therefor the IP of the client is compared with that of the router. When there is a match (e.g. both have "192.168." (8 characters), the client is from inside. <br>
 
