@@ -20,7 +20,7 @@ This data is processed and displayed on the webinterface in different ways:
 In addition, the data is sent via mosquitto in the form of a json array (2 formats)
 
 ## monthly report:
-This report contains the figures over a timeperiod of a month. At a new month, the current values are saved in a file. Now we can calculate the value by subtraction 2 months from eachother. In the current month we se this value 'todate'.
+This report contains the figures over a timeperiod of a month. At a new month, the current values are saved in a file. Now we can calculate the value by subtraction 2 months from each other. In the current month we see this value as 'todate'.
 
 ![report](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/f4eea8d3-1fdf-45a1-a9e2-30c7cac76e5b)
 
