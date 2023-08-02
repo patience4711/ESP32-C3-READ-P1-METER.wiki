@@ -13,11 +13,8 @@ At console open, this value = true. It means that all debuginfo is shown in the 
 ## test serial port ##
 If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now type '10;telegram'. A test telegram will be sent.
 
-
-In this case the data sent (AABBCC) was returned, so the serial communication is correct.<br>
-When there is no text after 'answer', there is no answer.
 ## polling
-We can poll manually to see the issued command and the extracted inverter data.
-If we want to poll inverter 0 we issue **10;poll=0**.
+We can poll the p1 meter manually to see the issued command and the extracted inverter data.
+If we want to poll the meter we issue **10;poll**.
 ## tricks
-We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, we can see what is happening in the console.
+We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and browse the webinterface in another page, we can see what is happening in the console.
