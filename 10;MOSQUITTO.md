@@ -31,3 +31,6 @@ In domoticz you can define a sensor for a p1 meter. This sensor has an identity 
 
 ## get data
 We can trigger the poll of the p1 meter by sending a json like {"poll":1}. The data will be returned then. 
+
+## memory check
+If we setup a sensor in domoticz we can monitor the heap of the ESP. The state idx is used for that.
