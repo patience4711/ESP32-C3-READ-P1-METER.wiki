@@ -6,6 +6,7 @@ In most hardware setups, the resistor is connected to vcc, some say 5v, others s
 ![RJ_11](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/2ee56d53-de5a-4f27-a8f4-3a69c9bcbf04)
 
 After soldering on a little piece of stripboard. The capacity seems not needed on the newest meters.<br>
-![p1wire3](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/5d9ffdbe-cdbb-4963-82d2-1bfe1e2ebe8b)
+![p1wire4](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/20bbb215-2582-4a5a-b9e9-81ad1840090b)
+
 
 
