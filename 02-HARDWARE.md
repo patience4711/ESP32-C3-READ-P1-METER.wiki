@@ -4,3 +4,7 @@ In most hardware setups, the resistor is connected to vcc, some say 5v, others s
 
 ![p1WIRING](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/105c0368-3a84-4506-aaa0-0b2130011240)
 
+After soldering on a little piece of stripboard.<br>
+![p1wire3](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/5d9ffdbe-cdbb-4963-82d2-1bfe1e2ebe8b)
+
+
