@@ -1,6 +1,5 @@
 The hardware is very simple. just a nodeMcu and a 6-core wire with an RJ-11 jacket. The wiring is explained in the picture below.
-The capacity is there to prevent the VCC to drop too much when the ESP becomes active. It seems that this is not neccesary on the more recent meters.
-In most hardware setups, the resistor is connected to vcc, some say 5v, others say that it works with 3.3v as well. So i figured that we can pull up the rx port with a pin of the ESP. Will update if i know that it works.
+In most hardware setups, the resistor is connected to vcc, some say 5v, others say that it works with 3.3v as well. So i figured that we can pull up the rx port with a pin of the ESP. And that works oke, maybe it helps to prevent the contineous serial transmission of the meter (costs energy).
 
 This wiring is suitable for a meter with a so called open collector output. With other meters this software works likely but a signal inverter is necessary.
 
