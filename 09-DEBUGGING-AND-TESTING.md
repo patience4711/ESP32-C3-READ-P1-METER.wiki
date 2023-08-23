@@ -4,8 +4,15 @@ The console commands are always preceded with '10;'.<br>
 When we open the console, the output of a poll shows up in the screen. Some commands:
 * 10;files // shows which files are in the SPIFFS
 * 10;delete=filename  // deletes a file from SPIFFS
-<br>Click help to see more commands.
+<br>Click 'help' to all commands.
 In addition there is info on the serial poort that can be watched with the serial communicater or arduino serial monitor.
+
+## testfiles
+At boottime the meter is polled instantly and if these file not exist, the telegram is written into 'testFile.txt' and a small log to 'logChar.txt'.
+These files can be deleted with the consolecommand '10;testdel'. Then they are rewritten at the next boot.
+With the console command 10;decode this telegram can be decoded.
+
+
 ## 10;DIAG
 At console open, this value = true. It means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console but if you forgot, it is set to 0 at a successfull healthcheck.
 
