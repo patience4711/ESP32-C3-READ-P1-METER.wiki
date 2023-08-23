@@ -16,9 +16,6 @@ With the console command 10;decode this telegram can be decoded.
 ## 10;DIAG
 At console open, this value = true. It means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console but if you forgot, it is set to 0 at a successfull healthcheck.
 
-## test serial port ##
-If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now type '10;telegram'. A test telegram will be sent.
-
 ## polling
 We can poll the p1 meter manually to see the issued command and the extracted inverter data.
 If we want to poll the meter we issue **10;poll**.
