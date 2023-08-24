@@ -28,6 +28,7 @@ An eventual external led does the same as the blue onboard led.
 ### functions of the button / led
 The led flashes 3 times at boot, meaning that a connection to wifi is made. When it lights up continuously, the accesspoint is opened.
 <br> When the coordinator is started, the led flashes at every send command, and at a poll once.<br>
+- Test: On a click on the button, the testfiles are wiped, the meter is polled and the results are saved, like at bootup.<br>
 - Reboot: Keep the button pressed, the LED goes on after a few moments.
 If you release it now, the ESP-ECU will reboot.<br>
 
