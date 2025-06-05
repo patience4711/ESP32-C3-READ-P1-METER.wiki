@@ -5,8 +5,9 @@ Since my meter is too far away from my router (no wifi connection) i had to use 
 
 This wiring is suitable for a meter with a so called open collector output. With other meters this software works likely but a signal inverter may be necessary.
 
-![p1WIRING](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/15eee3b8-5cbb-4ce1-aa42-b28e1eb7a159)<br>
-
+![p1WIRING](https://github.com/patience4711/ESP-READ-P1-METER/blob/main/p1WIRING.jpg)<br>
+another suggestion using a long cable between.<br>
+![p1WIRING](https://github.com/patience4711/ESP-READ-P1-METER/blob/main/p1wiring_tel.jpg)<br>
 
 After soldering on a little piece of stripboard. The capacity seems not needed on the newest meters.<br>
 ![p1wire4](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/bdae3122-d2ec-4ab3-b3fd-ff18c4623abe)
