@@ -1,5 +1,5 @@
 ## Automatic polling
-The meter is polled automatically with an interval of 5 minutes. 
+The meter is polled automatically with an interval that can be defined in the menu settings. 
 
 ### values
 The data is received as a telegram. The values that are extracted are:
