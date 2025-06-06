@@ -10,7 +10,7 @@ Now we can put it open to the world with more peace of mind. But use a strong pa
 **note** the default value is 0, which means no security.
 
 ## SOFTWARE UPDATE:
-The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
+The software on the ESP32C3 can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
 
 ## request data via http:
 **http://ip_of_esp_ecu/API/telegram** returnes the last valid complete telegram that was received.
