@@ -1,4 +1,4 @@
-Welcome to the ESP-P1-METER wiki!
+Welcome to the ESP32C3-P1-METER wiki!
 
 This document will explain the building and use of the ESP-P1-METER.<br><br>
 
