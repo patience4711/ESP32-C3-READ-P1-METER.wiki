@@ -5,16 +5,12 @@ When we open the console, the output of a poll shows up in the screen. Some comm
 * 10;files // shows which files are in the SPIFFS
 * 10;delete=filename  // deletes a file from SPIFFS
 <br>Click 'help' to all commands.
-In addition there is info on the serial poort that can be watched with the serial communicater or arduino serial monitor.
 
-## testfiles
-At boottime the meter is polled instantly and if these file not exist, the telegram is written into 'testFile.txt' and a small log to 'logChar.txt'.
-These files can be deleted with the consolecommand '10;testdel'. Then they are rewritten at the next boot.
-With the console command 10;decode this telegram can be decoded.
-
+## SERIAL DEBUGGING
+In addition there is info on the serial port that can be watched with the serial communicator or arduino serial monitor. If you type LIST-COMMANDS in the serial monitor, you get a list of things you can do.
 
 ## 10;DIAG
-At console open, this value = true. It means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console but if you forgot, it is set to 0 at a successfull healthcheck.
+If this value = true it means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console. In the menu "settings you can also set this bool.
 
 ## polling
 We can poll the p1 meter manually to see the issued command and the extracted inverter data.
