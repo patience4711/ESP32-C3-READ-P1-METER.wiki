@@ -10,7 +10,7 @@ another suggestion using a long cable between.<br>
 ![p1WIRING](https://github.com/patience4711/ESP32-C3-READ-P1-METER/blob/main/p1wiring_tel.jpg)<br>
 
 After soldering on a little piece of stripboard.<br>
-![](https://github.com/patience4711/ESP32-C3-READ-P1-METER/blob/main/theEsp32c3.jpg)
+![](https://github.com/patience4711/ESP32-C3-READ-P1-METER/blob/main/hardware_2.jpg)
 
 
 
