@@ -13,9 +13,9 @@ Now we can put it open to the world with more peace of mind. But use a strong pa
 The software on the ESP32C3 can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
 
 ## request data via http:
-**http://ip_of_esp/api/v1/power** returnes the power usage and return.
-**http://ip_of_esp/API/telegram** returnes the last valid complete telegram that was received.
-When you issue a link like **http://ip_of_esp/get.Data** or **http://ip_of_esp/api/v1/data**, you'l get the signifficant data in a json format: {"ECON_HT":0,"ECON_LT":51.775,"ERET_HT":0,"ERET_LT":24.413,"PACTUAL_CON":335,"PACTUAL_RET":0,"enR":24.413,"enC":51.775,"aPo":335,"gAs":16.713,"rm":0}<br>
+**http://ip_of_esp/api/v1/power** returnes the power (usage and return).<br>
+**http://ip_of_esp/API/telegram** returnes the last valid complete telegram that was received.<br>
+**http://ip_of_esp/get.Data** or **http://ip_of_esp/api/v1/data**, provides the signifficant data in a json format: {"ECON_HT":0,"ECON_LT":51.775,"ERET_HT":0,"ERET_LT":24.413,"PACTUAL_CON":335,"PACTUAL_RET":0,"enR":24.413,"enC":51.775,"aPo":335,"gAs":16.713,"rm":0}<br>
 The numeric values are float.<br> 
  - ECON_HT     = Energy consumed High tariff<br> 
  - ECON_LT     = Energy consumed Low tariff <br>
