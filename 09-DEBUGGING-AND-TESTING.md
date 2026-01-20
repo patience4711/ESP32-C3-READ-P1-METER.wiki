@@ -1,10 +1,10 @@
 This system has a lot of debug capabilities. There is an infopage with a variables dump that can indicate where values are wrong.
 We can use the console to start and monitor some of the key processes.<br>
-The console commands are always preceded with '10;'.<br>
+
 When we open the console, the output of a poll shows up in the screen. Some commands:
-* 10;files // shows which files are in the SPIFFS
-* 10;delete=filename  // deletes a file from SPIFFS
-<br>Click 'help' to all commands.
+PRINTOUT-SPIFFS // shows which files are in the SPIFFS
+DELETE-FILE=filename  // deletes a file from SPIFFS
+<br>Click 'help' to see all commands.
 
 ## SERIAL DEBUGGING
 In addition there is info on the serial port that can be watched with the serial communicator or arduino serial monitor. If you type LIST-COMMANDS in the serial monitor, you get a list of things you can do.
@@ -17,3 +17,6 @@ We can poll the p1 meter manually to see the issued command and the extracted in
 If we want to poll the meter we issue **10;poll**.
 ## tricks
 We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and browse the webinterface in another page, we can see what is happening in the console.
+
+## start test
+When we check 'debug'in the settings page, and set poll frequency to 0. The system will at boot try to read a telegram. The result you can read by http://<ip_of_ESP32C3>/api/v1/data. This way you can experiment with various meters, just change settings and reboot. If you get your meter working this way, please open an issue and mension the meter modell and what settings. The meter can be added to the system then.
