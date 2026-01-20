@@ -8,3 +8,9 @@ admin password: This password is needed to access the webinterface of the ESP32C
 security level: This value is used to set the security level. 7 will work in most cases. ([See here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/08-MISCELLANEOUS#security))
 Follow the on-line instructions, when done your ESP32C3 is connected and you'l know its ip. The led flashes 3 times at reboot, this means that there is a wifi connection. Now the esp is starting the zigbee coordinator which is accompanied by short flashes of the led. Now connect your pc/laptop/smartphone back to your wifi. You can browse to the address of the ESP32C3-p1METER.
 
+## basic settings
+In the 'time config' page you should set your location long and lat and the gmt offset to get the correct system time.
+In the settings page you can start to fill in some things, please set poll frequency to 0 to be able to do the initial tests.
+If you have a sagemcom xs210_D ESMR5, you should uncheck baud 9600, uncheck 3phase meter and check rx invert. With other meters this must be investigated or asked to chatGpt. 
+
+
