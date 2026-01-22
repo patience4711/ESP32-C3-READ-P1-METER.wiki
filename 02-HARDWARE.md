@@ -5,7 +5,7 @@ Since my meter is too far away from my router (no wifi connection) i had to use 
 
 This wiring is suitable for a meter with a so called open collector output. With other meters this software works likely but a signal inverter may be necessary.
 
-![p1WIRING_c3](https://github.com/user-attachments/assets/dc0d4394-e17b-4a21-abaa-9f3eb75bb45b)
+![p1WIRING_c3](https://github.com/user-attachments/assets/5909a665-b6b5-4db0-9147-0f19ad789097)
 <br>
 another suggestion using a long cable between.<br>
 ![p1wiring_tel](https://github.com/user-attachments/assets/baab6375-aa9b-4fa1-91e6-0f82ff1d1bd2)
