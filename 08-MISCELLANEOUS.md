@@ -1,3 +1,7 @@
+## REPORTING
+The system saves the meterdata to a file at the end of a month. In the report these files are used to get a list of the monthly usage. We can edit these files if there is a need to do that, f.i. we have corrupted spiffs. Via serial we can issue a command like <br>**WRITE-MONTH={"month":1,"CON_LT":2286.80,"CON_HT":1705.56,"RET_LT":413.07,"RET_HT":723.77,"GAS":1604.95}**  <br>
+Now the data is written to the file "/mvalues1.str in spiffs.
+
 ## SECURITY:
 Since this software is public, it would be easy to hack. This is why we have the option to configure a security. This means that the access to configuration pages is prevented from outside our home network. Therefor the IP of the client is compared with that of the router. When there is a match (e.g. both have "192.168." (8 characters), the client is from inside. <br>
 
