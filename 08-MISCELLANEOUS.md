@@ -19,14 +19,16 @@ The software on the ESP32C3 can be renewed 'over the air' (OTA). This works as f
 ## request data via http:
 **http://ip_of_esp/api/v1/power** returnes the power (usage and return).<br>
 **http://ip_of_esp/API/telegram** returnes the last valid complete telegram that was received.<br>
-**http://ip_of_esp/get.Data** or **http://ip_of_esp/api/v1/data**, provides the signifficant data in a json format: {"ECON_HT":0,"ECON_LT":51.775,"ERET_HT":0,"ERET_LT":24.413,"PACTUAL_CON":335,"PACTUAL_RET":0,"enR":24.413,"enC":51.775,"aPo":335,"gAs":16.713,"rm":0}<br>
+**http://ip_of_esp/api/v1/data**, provides the signifficant data in a json format: {"smr_version":"50","meter_model":1,"wifi_ssid":"WiFi.SSID()","wifi_strength":-35,"total_power_import_t1_kwh":1754.531,"total_power_import_t2_kwh":2331.301,"total_power_export_t1_kwh":723.904,"total_power_export_t2_kwh":413.349,"active_power_w":215,"active_power_l1_w":0}<br>
+**http://ip_of_esp/get.Data** also a json:  {"timestamp":"22/01 18:46","CON_HT":1754.549,"CON_LT":2331.301,"RET_HT":723.904,"RET_LT":413.349,"POWER_CON":212,"POWER_RET":0,"enR":1137.253,"enC":4085.85,"aPo":212,"gAs":1690.715,"threePhase":false,"rm":0}
+
 The numeric values are float.<br> 
- - ECON_HT     = Energy consumed High tariff<br> 
- - ECON_LT     = Energy consumed Low tariff <br>
- - ERET_HT     = Energy returned High tariff<br> 
- - ERET_LT     = Energy returned Low tariff <br>
- - PACTUAL_CON = actual power consumed<br>
- - PACTUAL_RET = actual power returned<br>
- - mGAS        = gas consumed<br>
+ - CON_HT     = Energy consumed High tariff<br> 
+ - CON_LT     = Energy consumed Low tariff <br>
+ - RET_HT     = Energy returned High tariff<br> 
+ - RET_LT     = Energy returned Low tariff <br>
+ - POWER_CON = actual power consumed<br>
+ - POWER_RET = actual power returned<br>
+ - gAs        = gas consumed<br>
 
 
