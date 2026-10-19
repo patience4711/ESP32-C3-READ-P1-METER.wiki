@@ -1,12 +1,12 @@
 ## working
 This ESP-P1-METER consists of an ESP32C3 super mini module and a 6-core wire with an RJ11 jacket. The ESP module is via the serial1 port connected to the P1-meter. We still have the normal usb port available for debugging.
 
-The ESP32C3 is capable of communicating with the meter via a serial connection. The data is transmitted in the form of a text document, called a 'telegram'. 
+The ESP32C3 is capable of reading data from the meter via a serial connection (rj5). The data is transmitted in the form of a text document, called a 'telegram'. 
 This telegram is processed and the extracted values are displayed in a webinterface and are broadcasted via api's and/orMosquitto. Therefore the device should be connected to your home network (wifi).
 
 ## polling
-The program polls data in a configurable frequency 0.5, 1, 5 minutes. Or on demand when higher polling frequencies are needed. It starts pulling the Rx of the meter high which triggers data transmission by the meter. 
-The P1-meter data has the form of a textdocument and is called 'telegram'. This document consists of lines that each represent a value. The program reads the serial port until a startcharacter is found. Now the next incoming bytes are stored in a char array until the endcharacter is encountered. 
+The program polls data in a configurable frequency 0.5, 1, 5 minutes or on demand when higher polling frequencies are needed. It starts pulling the Rx of the meter high which triggers data transmission by the meter. 
+The P1-meter data has the form of a textdocument and is called 'telegram'. The program reads from the serial port until a startcharacter is found. Now the next incoming bytes are stored in a char array until the endcharacter is encountered. 
 Next the checksum calculation is done and when the char array is approved, the interesting values can be extracted. Since we have the complete telegram stored, we can serve it on request.  see picture:
 <br>![telegram](https://github.com/patience4711/ESP-READ-P1-METER/assets/12282915/0dac10d5-4b24-4040-9c0b-da074e9541c3)
 
