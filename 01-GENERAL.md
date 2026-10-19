@@ -1,3 +1,9 @@
+## purpose
+This program supplies clients with data that can be used to control processes. Examples:
+- a solar battery needs to know when there is energy available to charge the battery
+- a solar inverter needs to know if there unwanted energy returned so it can be throttled
+- a solar diverter needs to know if there is energy available to charge a hot water cylinder.
+This software is completely compatible with a p1 dongle from HomeWizzard. 
 ## working
 This ESP-P1-METER consists of an ESP32C3 super mini module and a 6-core wire with an RJ11 jacket. The ESP module is via the serial1 port connected to the P1-meter. We still have the normal usb port available for debugging.
 
