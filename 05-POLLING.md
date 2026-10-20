@@ -1,6 +1,10 @@
-## Automatic polling
-The meter is polled automatically (or not) with an interval that can be defined in the menu 'settings'. If we put this value below 10<br>
-The polling is done when a client requests for data. In that case the polling is done when the previous poll is older than the set value.<br>
+## polling the meter
+This means that the meter is asked for data and the ESP reads and analyses this. This can be done automatically or on demand.
+ 
+### polling frequency
+In the settings we can choose a polling frequency. If we choose 30, 60, or 300 seconds, the meter will be polled with these invervals.
+if we choose an "on demand" option, the meter is polled when a data request (api/v1/data or /api/v1/power) is received.<br>
+The on 'demand 3' means that the meter is only polled when the previous poll is older than 3 seconds. 
 <strong>Please note:</strong> At these high frequencies the mosquitto transmission is disabled to prevent crashes of the cpu.  
 
 ### values
