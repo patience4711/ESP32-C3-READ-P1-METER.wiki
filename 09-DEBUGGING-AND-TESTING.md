@@ -18,5 +18,11 @@ If we want to poll the meter we issue **10;poll**.
 ## tricks
 We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and browse the webinterface in another page, we can see what is happening in the console.
 
-## start test
-When we check 'debug'in the settings page, and set poll frequency to 0. The system will at boot try to read a telegram. The result you can read by http://<ip_of_ESP32C3>/api/v1/data. This way you can experiment with various meters, just change settings and reboot. If you get your meter working this way, please open an issue and mension the meter modell and what settings. The meter can be added to the system then.
+## stress test
+In the 'settings page' put the pollFrequency on 'demand 3' and save<br> 
+Open a terminal in linux, and run: START_TIME=$(date +"%H:%M:%S"); while true; do curl -s -o /dev/null http://192.168.0.xxx/api/v1/data; echo -ne "Started at: $START_TIME | Last poll: $(date +%H:%M:%S)\r"; sleep 3; done<br>
+Now the ESP is asked for data every 3 seconds, just like a battery or other real-time info demanding client would do.
+in the frontpage we can see the polling frequency and check that the system keeps up with this load.<br>
+If not, choose another 'on-demand' option in the settingspage, if needed continue until the esp keeps up.
+
+
