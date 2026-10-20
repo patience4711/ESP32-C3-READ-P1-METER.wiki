@@ -25,4 +25,6 @@ Now the ESP is asked for data every 3 seconds, just like a battery or other real
 in the frontpage we can see the polling frequency and check that the system keeps up with this load.<br>
 If not, choose another 'on-demand' option in the settingspage, if needed continue until the esp keeps up.
 
+TIP: if your terminal closed during this test you can open a new terminal and type 'pkill -f curl' to kill the test and check with 'ps aux | grep curl'
+
 
