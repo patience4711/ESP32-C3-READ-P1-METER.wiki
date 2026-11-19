@@ -1,7 +1,11 @@
-The hardware is very simple. Only an esp32c3 super mini, a 6-core wire with an RJ-11 jacket and a 4k7 resistor. ( i have 2 10K in parallel) If you want to make it nice you can use a piece of stripboard and a 4 core screw terminal. The wiring is explained in the picture below. Keep in mind that when the antenna of the esp is not above the stripboard, it improves the wifi experience.
+The hardware is very simple. Only an esp32c3 super mini, a 6-core wire with an RJ-12 jacket and a 4k7 resistor. ( i have 2 10K in parallel) If you want to make it nice you can use a piece of stripboard and a 4 core screw terminal. The wiring is explained in the picture below. Keep in mind that when the antenna of the esp is not above the stripboard, it improves the wifi experience.
 The system  pulles-up the rx (D3) port with the D5 pin of the ESP. This triggers the output of a telegram by the meter. This works oke, maybe it helps to prevent the contineous serial transmission of the meter (costs energy).
 
 Since my meter is too far away from my router (no wifi connection) i had to use a 15m long 4 core telephone cable to position the ESP closer to the router. This works oke.
+
+the pinout of a male rj12 plug:<br>
+<img width="300" height="231" alt="rj12_male" src="https://github.com/user-attachments/assets/182baeda-85f4-4355-9b58-285ad554450b" />
+
 
 This wiring is suitable for a meter with a so called open collector output. With other meters this software works likely but a signal inverter may be necessary.
 
